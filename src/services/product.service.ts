@@ -46,7 +46,7 @@ export class ProductService {
       category: 'Women\'s Road Running Shoes',
       type: 'Women',
       price: 180,
-      imageUrl: 'https://picsum.photos/id/50/800/800',
+      imageUrl: 'https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/0b3e6a5ef6cf471db6b0e17f0c22cc5c_9366/Real_Madrid_25-26_JN8869_21_model.jpg',
       isNew: true
     },
     {
